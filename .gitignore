@@ -1,23 +1,40 @@
+# Secrets / env
 .env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+credentials.json
+service-account.json
+
+# Claude / editor state
 .claude
-.vercel
+.vscode/
+.idea/
+*.swp
+.opencode
+.linear.toml
+.agents
+
+# OS
 .DS_Store
-.env*.local
+Thumbs.db
+
+# Build artifacts
+node_modules
+dist/
+build/
+.next*
+.turbo*
+.turbo-prune-web
+.vercel
 *.tsbuildinfo
 
+# Experiments (with nested allowlist)
 experiments/
 !apps/web/experiments/
 !apps/web/experiments/**
 
-.agents
-
-.turbo*
-.turbo-prune-web
-
-node_modules
-
-.opencode
-.linear.toml
-
-.next*
+# Tooling
 .gstack/
